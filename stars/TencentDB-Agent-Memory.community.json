@@ -1,22 +1,22 @@
 {
   "repo": "TencentCloud/TencentDB-Agent-Memory",
-  "stars": 31437,
-  "forks": 3090,
+  "stars": 31456,
+  "forks": 3091,
   "watchers": 91,
   "issues_total": 566,
-  "issues_open": 319,
-  "issues_closed": 247,
-  "pr_total": 1507,
-  "pr_open": 540,
-  "pr_merged": 138,
+  "issues_open": 309,
+  "issues_closed": 257,
+  "pr_total": 1515,
+  "pr_open": 522,
+  "pr_merged": 147,
   "releases": 23,
-  "commits": 90,
+  "commits": 99,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "created_at": "2026-04-07T06:34:26Z",
-  "pushed_at": "2026-12-10T02:15:01Z",
-  "updated_at": "2026-12-10T08:09:35Z",
-  "disk_kb": 67487,
+  "pushed_at": "2026-12-11T09:18:31Z",
+  "updated_at": "2026-12-11T11:57:21Z",
+  "disk_kb": 67675,
   "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
   "topics": [
     "agent",
@@ -30,5 +30,5 @@
     "vector-search"
   ],
   "contributors_est": 54,
-  "contributors": 34
+  "contributors": 36
 }
