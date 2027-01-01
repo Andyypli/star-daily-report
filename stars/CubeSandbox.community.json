@@ -1,6 +1,6 @@
 {
   "repo": "TencentCloud/CubeSandbox",
-  "stars": 13797,
+  "stars": 13798,
   "forks": 1298,
   "watchers": 50,
   "issues_total": 752,
@@ -15,7 +15,7 @@
   "license": "NOASSERTION",
   "created_at": "2026-04-10T03:00:31Z",
   "pushed_at": "2027-01-01T03:35:42Z",
-  "updated_at": "2027-01-01T01:39:05Z",
+  "updated_at": "2027-01-01T04:05:28Z",
   "disk_kb": 95523,
   "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
   "topics": [
